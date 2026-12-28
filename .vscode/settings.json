@@ -1,0 +1,24 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "eslint.enable": true, // Enable ESLint in VS Code
+  "eslint.validate": [
+    "javascript", // Validate JavaScript files
+    "javascriptreact", // Validate React files
+    "json" // Validate JSON files
+  ],
+  "chat.mcp.serverSampling": {
+    "arvato-service-desk-assistant/.vscode/mcp.json: atlassian": {
+      "allowedModels": ["copilot/claude-sonnet-4.5"]
+    }
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "chat.tools.terminal.autoApprove": {
+    "npx vitest": true
+  }
+  // "editor.codeActionsOnSave": {
+  //     "source.fixAll.eslint": true // Automatically fix ESLint issues on save
+  // }
+}

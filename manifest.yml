@@ -1,0 +1,37 @@
+modules:
+  global:ui:
+    - key: forge-global-poc-global-ui
+      resource: main
+      render: native
+      resolver:
+        function: resolver
+      title: Forge Global UI POC
+      icon: resource:icons;icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+  - key: frame
+    path: src/frame/build
+    tunnel:
+      port: 3000
+  - key: icons
+    path: icons
+permissions:
+  external:
+    fetch:
+      backend:
+        - address: "https://aip-ui-dev.azurewebsites.net"
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  compatibility:
+    confluence:
+      required: false
+    jira:
+      required: true
+  id: ari:cloud:ecosystem::app/34861d86-6269-4eb5-bf9c-a5bebbb64252
